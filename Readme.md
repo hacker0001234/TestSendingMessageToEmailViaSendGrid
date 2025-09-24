@@ -1,0 +1,1 @@
+Акаунт, с которого ты оправляешь текст(mail.sendgrid.from) на чию-то почту, должен быть верификован в sendGrid как Single Sender Verification.
